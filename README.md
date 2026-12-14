@@ -7,6 +7,6 @@ Hi! I'm Kevin, an 18-year-old French student and a nerd who enjoys design, game 
 - 🎥A [YouTube](https://youtube.com/@KevFR) channel about IT and Progressbar95
 - 👨‍🎓Founder of a [KevFR8 Studio](https://kevfr8studio.github.io)
 
-😉 <a href="https://kevfr8.github.io/">more useless info about me!</a>
+😉 [More useless info about me!](https://kevfr8.github.io)
 
 KevFR © 2026
